@@ -1,3 +1,8 @@
 .pytest_cache/
 **/__pycache__/
 *.py[cod]
+
+# Generated indexes & local LLM response cache
+artifacts/bm25_index.pkl
+artifacts/faiss.index
+artifacts/llm_cache.jsonl
