@@ -1,0 +1,11 @@
+fastmcp
+rank-bm25
+faiss-cpu
+sentence-transformers
+scipy
+pydantic
+numpy
+pandas
+matplotlib
+pytest
+requests
