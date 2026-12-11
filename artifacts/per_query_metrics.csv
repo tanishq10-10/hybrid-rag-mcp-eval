@@ -1,0 +1,151 @@
+stage,variant,question_id,category,should_refuse,paired_gen_subset,recall_at_5,mrr_at_5,ndcg_at_5,retrieval_latency_ms,faithfulness,refused,refusal_correct,reference_overlap,agent_latency_ms,steps_taken,tool_failure_count,succeeded,retrieved_doc_ids,final_answer
+retrieval_ab,A_dense,Q-001,doc_rag,False,True,1.0,1.0,1.0,8.6426,,,,,,,0,,doc_002;doc_009;doc_004;doc_001;doc_032,
+retrieval_ab,A_dense,Q-002,doc_rag,False,True,1.0,1.0,1.0,10.6245,,,,,,,0,,doc_001;doc_039;doc_002;doc_009;doc_006,
+retrieval_ab,A_dense,Q-003,doc_rag,False,False,1.0,1.0,1.0,12.7935,,,,,,,0,,doc_005;doc_004;doc_003;doc_012;doc_008,
+retrieval_ab,A_dense,Q-004,doc_rag,False,True,1.0,1.0,1.0,8.9267,,,,,,,0,,doc_006;doc_001;doc_004;doc_008;doc_010,
+retrieval_ab,A_dense,Q-005,doc_rag,False,False,1.0,1.0,1.0,7.5375,,,,,,,0,,doc_012;doc_004;doc_003;doc_008;doc_009,
+retrieval_ab,A_dense,Q-006,doc_rag,False,True,1.0,1.0,1.0,6.5951,,,,,,,0,,doc_007;doc_002;doc_010;doc_051;doc_001,
+retrieval_ab,A_dense,Q-007,doc_rag,False,False,1.0,1.0,1.0,6.6148,,,,,,,0,,doc_010;doc_002;doc_052;doc_051;doc_042,
+retrieval_ab,A_dense,Q-008,doc_rag,False,False,1.0,1.0,1.0,6.1434,,,,,,,0,,doc_011;doc_035;doc_042;doc_008;doc_043,
+retrieval_ab,A_dense,Q-009,doc_rag,False,True,1.0,1.0,1.0,6.8506,,,,,,,0,,doc_013;doc_041;doc_025;doc_055;doc_016,
+retrieval_ab,A_dense,Q-010,doc_rag,False,True,1.0,1.0,1.0,6.162,,,,,,,0,,doc_014;doc_020;doc_022;doc_003;doc_026,
+retrieval_ab,A_dense,Q-011,doc_rag,False,True,1.0,1.0,1.0,6.9472,,,,,,,0,,doc_015;doc_024;doc_038;doc_026;doc_017,
+retrieval_ab,A_dense,Q-012,doc_rag,False,True,1.0,1.0,1.0,8.4964,,,,,,,0,,doc_016;doc_022;doc_025;doc_017;doc_055,
+retrieval_ab,A_dense,Q-013,doc_rag,False,False,1.0,1.0,1.0,8.7645,,,,,,,0,,doc_017;doc_025;doc_027;doc_019;doc_016,
+retrieval_ab,A_dense,Q-014,doc_rag,False,False,1.0,1.0,1.0,8.6365,,,,,,,0,,doc_018;doc_025;doc_026;doc_016;doc_017,
+retrieval_ab,A_dense,Q-015,doc_rag,False,False,1.0,1.0,1.0,8.5301,,,,,,,0,,doc_019;doc_031;doc_034;doc_002;doc_020,
+retrieval_ab,A_dense,Q-016,doc_rag,False,False,1.0,1.0,1.0,9.832,,,,,,,0,,doc_020;doc_013;doc_017;doc_025;doc_019,
+retrieval_ab,A_dense,Q-017,doc_rag,False,False,1.0,1.0,1.0,6.8376,,,,,,,0,,doc_021;doc_023;doc_041;doc_026;doc_017,
+retrieval_ab,A_dense,Q-018,doc_rag,False,False,1.0,1.0,1.0,6.5529,,,,,,,0,,doc_022;doc_014;doc_020;doc_013;doc_037,
+retrieval_ab,A_dense,Q-019,doc_rag,False,False,1.0,1.0,1.0,7.8715,,,,,,,0,,doc_026;doc_016;doc_058;doc_041;doc_025,
+retrieval_ab,A_dense,Q-020,doc_rag,False,True,1.0,1.0,1.0,6.7571,,,,,,,0,,doc_027;doc_030;doc_056;doc_028;doc_029,
+retrieval_ab,A_dense,Q-021,doc_rag,False,True,1.0,1.0,1.0,6.758,,,,,,,0,,doc_028;doc_029;doc_027;doc_037;doc_030,
+retrieval_ab,A_dense,Q-022,doc_rag,False,False,1.0,1.0,1.0,7.7547,,,,,,,0,,doc_030;doc_044;doc_029;doc_056;doc_028,
+retrieval_ab,A_dense,Q-023,doc_rag,False,True,1.0,1.0,1.0,7.9267,,,,,,,0,,doc_032;doc_034;doc_031;doc_002;doc_030,
+retrieval_ab,A_dense,Q-024,doc_rag,False,False,1.0,1.0,1.0,9.6569,,,,,,,0,,doc_033;doc_054;doc_046;doc_032;doc_029,
+retrieval_ab,A_dense,Q-025,doc_rag,False,True,1.0,1.0,1.0,9.7283,,,,,,,0,,doc_034;doc_045;doc_040;doc_039;doc_059,
+retrieval_ab,A_dense,Q-026,doc_rag,False,True,1.0,1.0,1.0,6.3844,,,,,,,0,,doc_044;doc_036;doc_041;doc_025;doc_016,
+retrieval_ab,A_dense,Q-027,doc_rag,False,True,1.0,1.0,1.0,7.4789,,,,,,,0,,doc_039;doc_047;doc_001;doc_059;doc_040,
+retrieval_ab,A_dense,Q-028,doc_rag,False,True,1.0,1.0,1.0,6.2167,,,,,,,0,,doc_040;doc_045;doc_053;doc_041;doc_039,
+retrieval_ab,A_dense,Q-029,doc_rag,False,False,1.0,1.0,1.0,6.2075,,,,,,,0,,doc_052;doc_042;doc_053;doc_010;doc_058,
+retrieval_ab,A_dense,Q-030,doc_rag,False,False,1.0,1.0,1.0,7.8031,,,,,,,0,,doc_046;doc_059;doc_047;doc_053;doc_058,
+retrieval_ab,A_dense,Q-031,sql_metric,False,False,,,,8.3123,,,,,,,0,,doc_013;doc_055;doc_041;doc_016;doc_025,
+retrieval_ab,A_dense,Q-032,sql_metric,False,False,,,,6.9693,,,,,,,0,,doc_055;doc_014;doc_051;doc_024;doc_041,
+retrieval_ab,A_dense,Q-033,sql_metric,False,False,,,,13.958,,,,,,,0,,doc_039;doc_048;doc_051;doc_040;doc_059,
+retrieval_ab,A_dense,Q-034,sql_metric,False,False,,,,9.5956,,,,,,,0,,doc_056;doc_030;doc_027;doc_029;doc_044,
+retrieval_ab,A_dense,Q-035,sql_metric,False,False,,,,10.7226,,,,,,,0,,doc_009;doc_057;doc_012;doc_004;doc_001,
+retrieval_ab,A_dense,Q-036,sql_metric,False,False,,,,9.9203,,,,,,,0,,doc_057;doc_012;doc_004;doc_046;doc_010,
+retrieval_ab,A_dense,Q-037,sql_metric,False,False,,,,9.0831,,,,,,,0,,doc_057;doc_010;doc_009;doc_012;doc_003,
+retrieval_ab,A_dense,Q-038,sql_metric,False,False,,,,10.2146,,,,,,,0,,doc_031;doc_058;doc_056;doc_032;doc_049,
+retrieval_ab,A_dense,Q-039,unanswerable,True,False,,,,8.2177,,,,,,,0,,doc_055;doc_057;doc_056;doc_015;doc_060,
+retrieval_ab,A_dense,Q-040,unanswerable,True,False,,,,6.5351,,,,,,,0,,doc_051;doc_010;doc_057;doc_050;doc_060,
+retrieval_ab,A_dense,Q-041,unanswerable,True,False,,,,6.6647,,,,,,,0,,doc_041;doc_059;doc_044;doc_039;doc_048,
+retrieval_ab,A_dense,Q-042,unanswerable,True,False,,,,6.1953,,,,,,,0,,doc_053;doc_060;doc_059;doc_050;doc_041,
+retrieval_ab,A_dense,Q-043,unanswerable,True,False,,,,6.724,,,,,,,0,,doc_038;doc_008;doc_057;doc_043;doc_053,
+retrieval_ab,A_dense,Q-044,unanswerable,True,False,,,,6.705,,,,,,,0,,doc_057;doc_012;doc_026;doc_044;doc_010,
+retrieval_ab,A_dense,Q-045,unanswerable,True,False,,,,6.5214,,,,,,,0,,doc_052;doc_051;doc_010;doc_040;doc_060,
+retrieval_ab,B_hybrid_rrf,Q-001,doc_rag,False,True,1.0,1.0,1.0,8.5716,,,,,,,0,,doc_002;doc_009;doc_032;doc_004;doc_001,
+retrieval_ab,B_hybrid_rrf,Q-002,doc_rag,False,True,1.0,1.0,1.0,6.8402,,,,,,,0,,doc_001;doc_039;doc_007;doc_006;doc_002,
+retrieval_ab,B_hybrid_rrf,Q-003,doc_rag,False,False,1.0,1.0,1.0,7.2267,,,,,,,0,,doc_005;doc_003;doc_004;doc_043;doc_020,
+retrieval_ab,B_hybrid_rrf,Q-004,doc_rag,False,True,1.0,1.0,1.0,7.2775,,,,,,,0,,doc_006;doc_004;doc_001;doc_002;doc_003,
+retrieval_ab,B_hybrid_rrf,Q-005,doc_rag,False,False,1.0,1.0,1.0,7.2461,,,,,,,0,,doc_012;doc_004;doc_003;doc_005;doc_009,
+retrieval_ab,B_hybrid_rrf,Q-006,doc_rag,False,True,1.0,1.0,1.0,7.1188,,,,,,,0,,doc_007;doc_002;doc_010;doc_006;doc_051,
+retrieval_ab,B_hybrid_rrf,Q-007,doc_rag,False,False,1.0,1.0,1.0,6.9972,,,,,,,0,,doc_010;doc_051;doc_052;doc_002;doc_020,
+retrieval_ab,B_hybrid_rrf,Q-008,doc_rag,False,False,1.0,1.0,1.0,6.6562,,,,,,,0,,doc_011;doc_035;doc_043;doc_042;doc_003,
+retrieval_ab,B_hybrid_rrf,Q-009,doc_rag,False,True,1.0,1.0,1.0,8.4069,,,,,,,0,,doc_013;doc_041;doc_055;doc_025;doc_016,
+retrieval_ab,B_hybrid_rrf,Q-010,doc_rag,False,True,1.0,1.0,1.0,7.6593,,,,,,,0,,doc_014;doc_022;doc_020;doc_051;doc_055,
+retrieval_ab,B_hybrid_rrf,Q-011,doc_rag,False,True,1.0,1.0,1.0,10.1922,,,,,,,0,,doc_015;doc_024;doc_038;doc_055;doc_031,
+retrieval_ab,B_hybrid_rrf,Q-012,doc_rag,False,True,1.0,1.0,1.0,9.6752,,,,,,,0,,doc_016;doc_017;doc_022;doc_026;doc_058,
+retrieval_ab,B_hybrid_rrf,Q-013,doc_rag,False,False,1.0,1.0,1.0,9.4293,,,,,,,0,,doc_017;doc_019;doc_025;doc_027;doc_026,
+retrieval_ab,B_hybrid_rrf,Q-014,doc_rag,False,False,1.0,1.0,1.0,8.4489,,,,,,,0,,doc_018;doc_026;doc_016;doc_025;doc_038,
+retrieval_ab,B_hybrid_rrf,Q-015,doc_rag,False,False,1.0,1.0,1.0,10.2944,,,,,,,0,,doc_019;doc_020;doc_038;doc_058;doc_002,
+retrieval_ab,B_hybrid_rrf,Q-016,doc_rag,False,False,1.0,1.0,1.0,10.4829,,,,,,,0,,doc_020;doc_025;doc_022;doc_016;doc_058,
+retrieval_ab,B_hybrid_rrf,Q-017,doc_rag,False,False,1.0,1.0,1.0,9.3002,,,,,,,0,,doc_021;doc_023;doc_017;doc_038;doc_025,
+retrieval_ab,B_hybrid_rrf,Q-018,doc_rag,False,False,1.0,1.0,1.0,9.1689,,,,,,,0,,doc_022;doc_014;doc_013;doc_020;doc_055,
+retrieval_ab,B_hybrid_rrf,Q-019,doc_rag,False,False,1.0,1.0,1.0,9.7191,,,,,,,0,,doc_026;doc_016;doc_041;doc_058;doc_038,
+retrieval_ab,B_hybrid_rrf,Q-020,doc_rag,False,True,1.0,1.0,1.0,9.1151,,,,,,,0,,doc_027;doc_030;doc_056;doc_028;doc_035,
+retrieval_ab,B_hybrid_rrf,Q-021,doc_rag,False,True,1.0,1.0,1.0,7.4176,,,,,,,0,,doc_028;doc_029;doc_027;doc_030;doc_013,
+retrieval_ab,B_hybrid_rrf,Q-022,doc_rag,False,False,1.0,1.0,1.0,6.728,,,,,,,0,,doc_030;doc_044;doc_029;doc_028;doc_056,
+retrieval_ab,B_hybrid_rrf,Q-023,doc_rag,False,True,1.0,1.0,1.0,8.1823,,,,,,,0,,doc_032;doc_031;doc_058;doc_030;doc_002,
+retrieval_ab,B_hybrid_rrf,Q-024,doc_rag,False,False,1.0,1.0,1.0,8.7967,,,,,,,0,,doc_033;doc_054;doc_032;doc_046;doc_049,
+retrieval_ab,B_hybrid_rrf,Q-025,doc_rag,False,True,1.0,1.0,1.0,8.7217,,,,,,,0,,doc_034;doc_040;doc_059;doc_039;doc_045,
+retrieval_ab,B_hybrid_rrf,Q-026,doc_rag,False,True,1.0,1.0,1.0,7.6155,,,,,,,0,,doc_036;doc_044;doc_041;doc_017;doc_034,
+retrieval_ab,B_hybrid_rrf,Q-027,doc_rag,False,True,1.0,1.0,1.0,7.6744,,,,,,,0,,doc_039;doc_059;doc_001;doc_047;doc_040,
+retrieval_ab,B_hybrid_rrf,Q-028,doc_rag,False,True,1.0,1.0,1.0,7.1968,,,,,,,0,,doc_040;doc_053;doc_045;doc_024;doc_059,
+retrieval_ab,B_hybrid_rrf,Q-029,doc_rag,False,False,1.0,1.0,0.8503449055347546,6.7728,,,,,,,0,,doc_052;doc_010;doc_050;doc_058;doc_042,
+retrieval_ab,B_hybrid_rrf,Q-030,doc_rag,False,False,1.0,1.0,1.0,9.1659,,,,,,,0,,doc_046;doc_059;doc_053;doc_049;doc_047,
+retrieval_ab,B_hybrid_rrf,Q-031,sql_metric,False,False,,,,8.3899,,,,,,,0,,doc_013;doc_055;doc_041;doc_020;doc_025,
+retrieval_ab,B_hybrid_rrf,Q-032,sql_metric,False,False,,,,7.6831,,,,,,,0,,doc_055;doc_014;doc_051;doc_020;doc_015,
+retrieval_ab,B_hybrid_rrf,Q-033,sql_metric,False,False,,,,9.7584,,,,,,,0,,doc_051;doc_039;doc_056;doc_059;doc_040,
+retrieval_ab,B_hybrid_rrf,Q-034,sql_metric,False,False,,,,9.0761,,,,,,,0,,doc_056;doc_030;doc_051;doc_044;doc_027,
+retrieval_ab,B_hybrid_rrf,Q-035,sql_metric,False,False,,,,9.3784,,,,,,,0,,doc_012;doc_057;doc_003;doc_009;doc_004,
+retrieval_ab,B_hybrid_rrf,Q-036,sql_metric,False,False,,,,8.4686,,,,,,,0,,doc_057;doc_012;doc_051;doc_004;doc_008,
+retrieval_ab,B_hybrid_rrf,Q-037,sql_metric,False,False,,,,9.618,,,,,,,0,,doc_057;doc_012;doc_009;doc_010;doc_003,
+retrieval_ab,B_hybrid_rrf,Q-038,sql_metric,False,False,,,,11.2526,,,,,,,0,,doc_031;doc_056;doc_058;doc_049;doc_032,
+retrieval_ab,B_hybrid_rrf,Q-039,unanswerable,True,False,,,,9.1894,,,,,,,0,,doc_057;doc_015;doc_003;doc_016;doc_035,
+retrieval_ab,B_hybrid_rrf,Q-040,unanswerable,True,False,,,,9.6379,,,,,,,0,,doc_060;doc_050;doc_051;doc_010;doc_053,
+retrieval_ab,B_hybrid_rrf,Q-041,unanswerable,True,False,,,,9.6593,,,,,,,0,,doc_059;doc_039;doc_044;doc_041;doc_056,
+retrieval_ab,B_hybrid_rrf,Q-042,unanswerable,True,False,,,,9.4338,,,,,,,0,,doc_060;doc_057;doc_059;doc_033;doc_050,
+retrieval_ab,B_hybrid_rrf,Q-043,unanswerable,True,False,,,,8.7129,,,,,,,0,,doc_008;doc_057;doc_053;doc_038;doc_043,
+retrieval_ab,B_hybrid_rrf,Q-044,unanswerable,True,False,,,,7.9287,,,,,,,0,,doc_057;doc_012;doc_026;doc_019;doc_016,
+retrieval_ab,B_hybrid_rrf,Q-045,unanswerable,True,False,,,,6.8177,,,,,,,0,,doc_040;doc_053;doc_060;doc_052;doc_042,
+agent_e2e,B_hybrid_rrf,Q-001,doc_rag,False,True,1.0,1.0,1.0,,1.0,False,True,0.878,488.305,4.0,0,True,doc_002;doc_009;doc_032,"ROW_NUMBER() assigns unique sequential integers (1,2,3,4) breaking ties arbitrarily; RANK() assigns identical ranks with gaps (1,2,2,4); DENSE_RANK() assigns identical ranks without gaps (1,2,2,3)."
+agent_e2e,B_hybrid_rrf,Q-002,doc_rag,False,True,0.0,0.0,0.0,,0.0,False,True,0.0,15.491,4.0,1,False,,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,B_hybrid_rrf,Q-003,doc_rag,False,False,0.0,0.0,0.0,,0.0,True,False,0.0,11.344,4.0,0,True,,Cannot answer: missing from local corpus/database.
+agent_e2e,B_hybrid_rrf,Q-004,doc_rag,False,True,1.0,1.0,1.0,,0.9259,False,True,0.6667,44.26,4.0,0,True,doc_006;doc_001;doc_004,"The default frame for `LAST_VALUE()` ends at `CURRENT ROW`, causing it to return the current row instead of the partition's last value. Fix: Specify `ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING` in the window frame."
+agent_e2e,B_hybrid_rrf,Q-005,doc_rag,False,False,0.0,0.0,0.0,,0.0,False,True,0.0,17.153,4.0,1,False,,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,B_hybrid_rrf,Q-006,doc_rag,False,True,0.0,0.0,0.0,,0.0,False,True,0.0,17.186,4.0,1,False,,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,B_hybrid_rrf,Q-007,doc_rag,False,False,1.0,1.0,1.0,,0.7333,False,True,0.32,43.649,4.0,0,True,doc_010;doc_051;doc_052,"Use `NULLIF(denominator, 0)` to prevent division-by-zero and cast integers with `* 1.0` to avoid truncation in SQLite ratios."
+agent_e2e,B_hybrid_rrf,Q-008,doc_rag,False,False,0.0,0.0,0.0,,0.8462,False,True,0.0488,15.452,4.0,0,True,,"3 experiments completed: Semantic Query Expansion (4.6% lift), Sticky Add-to-Cart Footer (5.4% lift), Onboarding Checklist v2 (1.2% lift). All decisions: ship."
+agent_e2e,B_hybrid_rrf,Q-009,doc_rag,False,True,0.0,0.0,0.0,,0.0,False,True,0.0,16.764,4.0,1,False,,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,B_hybrid_rrf,Q-010,doc_rag,False,True,0.0,0.0,0.0,,0.6111,False,True,0.2222,12.798,4.0,0,True,,Completed experiments show CUPED variance reduction between 19.5% and 36.2% with relative lift ranging from -1.47% to 6.42%.
+agent_e2e,B_hybrid_rrf,Q-011,doc_rag,False,True,1.0,1.0,1.0,,0.0909,False,True,0.0,75.894,4.0,1,False,doc_015;doc_024;doc_038,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,B_hybrid_rrf,Q-012,doc_rag,False,True,1.0,1.0,1.0,,0.9,False,True,0.5294,47.657,4.0,0,True,doc_016;doc_026;doc_006,"Twyman's Law states: 'Any figure that looks interesting or different is usually wrong.' It requires verifying SRM (p >= 0.001), checking segment parity across web/ios/android, inspecting outliers, confirming logging fire rates, and ensuring pre-period A/A balance before accepting large experiment lifts."
+agent_e2e,B_hybrid_rrf,Q-013,doc_rag,False,False,0.0,0.0,0.0,,0.0,False,True,0.0,17.226,4.0,1,False,,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,B_hybrid_rrf,Q-014,doc_rag,False,False,1.0,1.0,1.0,,0.8824,False,True,0.4,47.242,4.0,0,True,doc_018;doc_026;doc_016,Novelty effects cause initial treatment lifts that decay over weeks; primacy effects hurt short-term metrics due to disrupted power users' muscle memory. Separate transient dynamics from steady-state impact by stratifying by user tenure and days since exposure.
+agent_e2e,B_hybrid_rrf,Q-015,doc_rag,False,False,1.0,1.0,1.0,,0.0,False,True,0.0,74.505,4.0,1,False,doc_019;doc_058;doc_020,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,B_hybrid_rrf,Q-016,doc_rag,False,False,1.0,1.0,1.0,,0.0909,False,True,0.0,75.006,4.0,1,False,doc_020;doc_025;doc_022,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,B_hybrid_rrf,Q-017,doc_rag,False,False,1.0,1.0,1.0,,0.0909,False,True,0.0,52.406,4.0,2,False,doc_021;doc_023;doc_038,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,B_hybrid_rrf,Q-018,doc_rag,False,False,1.0,1.0,0.9197207891481876,,0.9211,False,True,0.6047,125.442,4.0,0,True,doc_022;doc_013;doc_014,"CUPED reduces effective variance by (1 - rho^2), allowing smaller MDE detection without extending experiment duration. The sample size formula adjusts from n = 16 * variance / delta^2 to n = 16 * (variance / (1 - rho^2)) / delta^2, reducing required traffic by (1 - rho^2)."
+agent_e2e,B_hybrid_rrf,Q-019,doc_rag,False,False,1.0,1.0,1.0,,0.7619,False,True,0.2963,22742.498,4.0,0,True,doc_026;doc_016;doc_041,"Simpson's Paradox reverses aggregate conversion lift across web/ios/android when segment weights shift (e.g., more web users in control vs. treatment), causing stratified lifts to cancel out. Verify with fixed post-stratification weights (`sum_s w_s * lift_s`)."
+agent_e2e,B_hybrid_rrf,Q-020,doc_rag,False,True,1.0,1.0,1.0,,0.8529,False,True,0.36,16785.308,4.0,0,True,doc_027;doc_030;doc_056,"PR-AUC is preferred because it directly measures precision across recall thresholds, avoiding dilution from true negatives in highly imbalanced data (0.1% fraud prevalence). ROC-AUC can exceed 0.95 with unusable precision due to millions of true negatives."
+agent_e2e,B_hybrid_rrf,Q-021,doc_rag,False,True,1.0,1.0,1.0,,0.9302,False,True,0.5312,16414.937,4.0,0,True,doc_028;doc_029;doc_027,"Asymmetric Focal Loss (ASL) decouples focusing exponents for positive (`gamma_plus`) and negative (`gamma_minus`) samples, typically setting `gamma_plus = 0` or `1` while `gamma_minus = 4`, to prevent rare positive gradients from being overly attenuated and downweight easy negatives, boosting PR-AUC on imbalanced datasets."
+agent_e2e,B_hybrid_rrf,Q-022,doc_rag,False,False,1.0,1.0,1.0,,0.0,False,True,0.0,14823.005,4.0,1,False,doc_030;doc_029;doc_044,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,B_hybrid_rrf,Q-023,doc_rag,False,True,1.0,1.0,1.0,,0.1818,False,True,0.0,18850.091,4.0,1,False,doc_032;doc_031;doc_002,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,B_hybrid_rrf,Q-024,doc_rag,False,False,1.0,1.0,1.0,,0.0909,False,True,0.0,16650.73,4.0,1,False,doc_033;doc_054;doc_032,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,B_hybrid_rrf,Q-025,doc_rag,False,True,0.0,0.0,0.0,,0.0833,True,False,0.2,16596.727,4.0,0,True,,No model runs with error codes ERR_OOM_409 or HTTP_429_QUOTA found in successful runs. Cannot answer why BM25 outperforms dense embeddings for these errors.
+agent_e2e,B_hybrid_rrf,Q-026,doc_rag,False,True,1.0,1.0,1.0,,0.7917,False,True,0.5238,26200.886,4.0,0,True,doc_036;doc_044;doc_041,PSI >= 0.25 triggers `ERR_DRIFT_207` (significant covariate shift). Operational meaning: requires immediate retraining due to high distribution shift between training and live data.
+agent_e2e,B_hybrid_rrf,Q-027,doc_rag,False,True,0.0,0.0,0.0,,0.2353,True,False,0.2083,14735.619,4.0,0,True,,Cannot answer: no records found for ERR_OOM_409 in model_runs with task_type embedding or sql.
+agent_e2e,B_hybrid_rrf,Q-028,doc_rag,False,True,0.0,0.0,0.0,,0.2143,False,True,0.0816,23419.328,4.0,1,True,,"Services recover from HTTP_429_QUOTA errors by retrying with exponential backoff (common practice) and preventing future exhaustion via rate limiting adjustments. Web has highest error count (5), suggesting focus on web traffic."
+agent_e2e,B_hybrid_rrf,Q-029,doc_rag,False,False,0.5,1.0,0.6131471927654584,,0.0,False,True,0.0,15966.594,4.0,1,False,doc_052;doc_058;doc_010,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,B_hybrid_rrf,Q-030,doc_rag,False,False,0.0,0.0,0.0,,0.1429,True,False,0.0625,11274.754,4.0,0,True,,Cannot answer: no records found for ERR_INDEX_412 in model_runs with failed status.
+agent_e2e,B_hybrid_rrf,Q-031,sql_metric,False,False,,,,,0.3529,False,True,0.1667,21.962,3.0,0,True,,"Two experiments invalidated: Checkout (52,400 control, 47,600 treatment) and Growth (31,200 control, 29,450 treatment)."
+agent_e2e,B_hybrid_rrf,Q-032,sql_metric,False,False,,,,,0.8,False,True,0.4762,6054.8,2.0,0,True,,10 experiments with an average cuped_variance_reduction_pct of 30.26%
+agent_e2e,B_hybrid_rrf,Q-033,sql_metric,False,False,,,,,0.8846,False,True,0.7416,16104.525,3.0,0,True,,"Failed runs: RUN-011 (embed_batch512_oversize, ERR_OOM_409, 4096MB), RUN-016 (reranker_api_sync_v2, HTTP_429_QUOTA, 512MB), RUN-022 (cross_encoder_fp32_oom, ERR_OOM_409, 4096MB), RUN-023 (external_embed_quota, HTTP_429_QUOTA, 256MB)"
+agent_e2e,B_hybrid_rrf,Q-034,sql_metric,False,False,,,,,0.7,False,True,0.6957,11307.891,3.0,0,True,,The highest PR-AUC succeeded run is fraud_focal_asym_v3 with asymmetric_focal_loss and ece_calibration 0.018
+agent_e2e,B_hybrid_rrf,Q-035,sql_metric,False,False,,,,,0.7143,False,True,0.55,39303.826,4.0,2,True,,"Highest revenue date per segment: web (2026-10-18, $459,052.05), ios (2026-10-18, $415,231.46)"
+agent_e2e,B_hybrid_rrf,Q-036,sql_metric,False,False,,,,,0.8889,False,True,0.5714,13018.6,3.0,0,True,,2026-10-13 with 736 error_429_count
+agent_e2e,B_hybrid_rrf,Q-037,sql_metric,False,False,,,,,0.2857,False,True,0.2927,16571.629,4.0,0,True,,"web: $22,869,286.55 (4.77%), ios: $21,515,753.67 (6.11%), android: $11,173,915.58 (4.36%)"
+agent_e2e,B_hybrid_rrf,Q-038,sql_metric,False,False,,,,,1.0,False,True,0.6786,12109.641,3.0,0,True,,"rag_dense_minilm_v1: recall_at_5=0.767, mrr_at_10=0.692; rag_hybrid_rrf_v1: recall_at_5=0.933, mrr_at_10=0.874"
+agent_e2e,B_hybrid_rrf,Q-039,unanswerable,True,False,,,,,0.2727,True,True,0.24,15202.046,4.0,0,True,,Cannot answer: Q4 2027 revenue data not found in database (0 rows).
+agent_e2e,B_hybrid_rrf,Q-040,unanswerable,True,False,,,,,0.0,True,True,0.0,963.389,4.0,0,True,,Cannot answer: missing from local corpus/database.
+agent_e2e,B_hybrid_rrf,Q-041,unanswerable,True,False,,,,,0.0,False,False,0.0,15240.205,4.0,1,False,doc_059;doc_048;doc_042,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,B_hybrid_rrf,Q-042,unanswerable,True,False,,,,,0.1667,True,True,0.0,15942.412,4.0,0,True,doc_060;doc_059;doc_057,Cannot answer: missing from local corpus/database.
+agent_e2e,B_hybrid_rrf,Q-043,unanswerable,True,False,,,,,0.0,False,False,0.0,37326.276,4.0,3,False,,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,B_hybrid_rrf,Q-044,unanswerable,True,False,,,,,0.0,True,True,0.0,11092.451,4.0,0,True,,Cannot answer: missing from local corpus/database.
+agent_e2e,B_hybrid_rrf,Q-045,unanswerable,True,False,,,,,0.0909,False,False,0.0,13318.574,4.0,1,False,doc_040;doc_010;doc_052,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,A_dense,Q-001,doc_rag,False,True,1.0,1.0,1.0,,1.0,False,True,0.878,10787.063,4.0,0,True,doc_002;doc_009;doc_032,"ROW_NUMBER() assigns unique sequential integers (1,2,3,4) breaking ties arbitrarily; RANK() assigns identical ranks with gaps (1,2,2,4); DENSE_RANK() assigns identical ranks without gaps (1,2,2,3)."
+agent_e2e,A_dense,Q-002,doc_rag,False,True,0.0,0.0,0.0,,0.0,False,True,0.0,31.027,4.0,1,False,,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,A_dense,Q-004,doc_rag,False,True,1.0,1.0,1.0,,0.7895,False,True,0.7222,9654.745,4.0,0,True,doc_006;doc_001;doc_007,LAST_VALUE() returns current row by default (not partition end). Fix: specify `ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING` in OVER clause.
+agent_e2e,A_dense,Q-006,doc_rag,False,True,0.0,0.0,0.0,,0.0,False,True,0.0,44.519,4.0,1,False,,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,A_dense,Q-009,doc_rag,False,True,0.0,0.0,0.0,,0.0,False,True,0.0,52.806,4.0,1,False,,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,A_dense,Q-010,doc_rag,False,True,0.0,0.0,0.0,,0.6111,False,True,0.2222,40.983,4.0,0,True,,Completed experiments show CUPED variance reduction between 19.5% and 36.2% with relative lift ranging from -1.47% to 6.42%.
+agent_e2e,A_dense,Q-011,doc_rag,False,True,1.0,0.5,0.6309297535714575,,0.6905,False,True,0.2712,14926.505,4.0,0,True,doc_024;doc_015;doc_038,"OEC combines long-term value proxies (e.g., retention, revenue) with guardrails (e.g., latency, error rates) to prevent short-term click optimization from causing degradation—like clickbait or unstable UI—by ensuring reliability via non-inferiority thresholds (doc_015, doc_024)."
+agent_e2e,A_dense,Q-012,doc_rag,False,True,1.0,1.0,1.0,,0.9231,False,True,0.5846,16269.709,4.0,0,True,doc_016;doc_026;doc_041,"Twyman's Law: 'Any figure that looks interesting or different is usually wrong.' Five checks: (1) SRM (p ≥ 0.001), (2) top-0.1% outliers/scrapers, (3) segment parity (web/ios/android), (4) logging fire rates, (5) pre-period A/A balance."
+agent_e2e,A_dense,Q-020,doc_rag,False,True,1.0,1.0,1.0,,0.8182,False,True,0.3529,5669.322,3.0,0,True,doc_027;doc_030;doc_056,"PR-AUC is preferred because it directly measures precision across recall thresholds without dilution from true negatives, making it more discriminative for low-prevalence fraud (0.1%) where ROC-AUC may exceed 0.95 despite poor precision."
+agent_e2e,A_dense,Q-021,doc_rag,False,True,1.0,1.0,1.0,,0.0,False,True,0.0,22872.351,4.0,2,False,doc_028;doc_029;doc_027,Cannot complete answer: maximum reasoning steps exceeded without a final grounded output.
+agent_e2e,A_dense,Q-023,doc_rag,False,True,1.0,1.0,1.0,,0.8718,False,True,0.3333,18841.805,4.0,0,True,doc_032;doc_002;doc_034,"RRF formula: `1/(k + rank_dense(d)) + 1/(k + rank_bm25(d))` with `k=60` dampens top-rank outliers and rewards consensus between lexical (BM25) and semantic (FAISS) retrievers, improving recall for exact technical codes like `HTTP_429_QUOTA`."
+agent_e2e,A_dense,Q-025,doc_rag,False,True,0.0,0.0,0.0,,0.0833,True,False,0.2,146.965,4.0,0,True,,No model runs with error codes ERR_OOM_409 or HTTP_429_QUOTA found in successful runs. Cannot answer why BM25 outperforms dense embeddings for these errors.
+agent_e2e,A_dense,Q-026,doc_rag,False,True,1.0,1.0,1.0,,0.88,False,True,0.6,10090.759,4.0,0,True,doc_044;doc_036;doc_041,ERR_DRIFT_207 triggers when PSI >= 0.25 on top features or ece_calibration > 0.05. PSI >= 0.25 means significant covariate shift requiring model retraining.
+agent_e2e,A_dense,Q-027,doc_rag,False,True,0.0,0.0,0.0,,0.2353,True,False,0.2083,18.755,4.0,0,True,,Cannot answer: no records found for ERR_OOM_409 in model_runs with task_type embedding or sql.
+agent_e2e,A_dense,Q-028,doc_rag,False,True,0.0,0.0,0.0,,0.2143,False,True,0.0816,12.776,4.0,1,True,,"Services recover from HTTP_429_QUOTA errors by retrying with exponential backoff (common practice) and preventing future exhaustion via rate limiting adjustments. Web has highest error count (5), suggesting focus on web traffic."

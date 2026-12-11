@@ -1,0 +1,12 @@
+scope,metric,n_pairs,mean_variant_a,mean_variant_b,mean_lift,ci_95_low,ci_95_high,wilcoxon_stat,wilcoxon_p_value,significant_at_0_05,n_resamples
+stage1_retrieval_doc_rag,recall_at_5,30,1.0,1.0,0.0,0.0,0.0,0.0,1.0,False,1000
+stage1_retrieval_doc_rag,mrr_at_5,30,1.0,1.0,0.0,0.0,0.0,0.0,1.0,False,1000
+stage1_retrieval_doc_rag,ndcg_at_5,30,1.0,0.995011,-0.004989,-0.014966,0.0,0.0,0.317311,False,1000
+stage1_retrieval_all,retrieval_latency_ms,45,8.052682,8.513404,0.460722,-0.138182,0.976066,301.0,0.01375,True,1000
+stage2_agent_paired_15q,faithfulness,15,0.474473,0.454493,-0.01998,-0.186543,0.154991,13.0,0.865772,False,1000
+stage2_agent_paired_15q,reference_overlap,15,0.296953,0.28008,-0.016873,-0.100902,0.085238,8.0,0.310494,False,1000
+stage2_agent_paired_15q,agent_latency_ms,15,7297.339333,8914.750067,1617.410733,-4127.754775,7244.770862,59.0,0.977966,False,1000
+stage2_variant_b_audit,unanswerable_refusal_rate,7,,0.571429,,,,,,,0
+stage2_variant_b_audit,answerable_faithfulness,38,,0.447482,,,,,,,0
+stage2_variant_b_audit,p95_agent_latency_ms,45,,25644.5744,,,,,,,0
+stage2_variant_b_audit,total_tool_failures,45,,22.0,,,,,,,0
